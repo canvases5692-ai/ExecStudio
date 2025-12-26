@@ -1,0 +1,100 @@
+{
+  "colorScheme": "dark",
+  "fonts": [
+    {
+      "family": "Manrope",
+      "count": 72
+    },
+    {
+      "family": "Manrope Fallback",
+      "count": 72
+    },
+    {
+      "family": "sans-serif",
+      "count": 72
+    }
+  ],
+  "colors": {
+    "primary": "#E5EFFF",
+    "accent": "#000A19",
+    "background": "#666A73",
+    "textPrimary": "#000A19",
+    "link": "#000A19"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Manrope",
+      "heading": "Manrope"
+    },
+    "fontStacks": {
+      "body": [
+        "Manrope",
+        "Manrope Fallback",
+        "sans-serif"
+      ],
+      "heading": [
+        "Manrope",
+        "Manrope Fallback",
+        "sans-serif"
+      ],
+      "paragraph": [
+        "Manrope",
+        "Manrope Fallback",
+        "sans-serif"
+      ]
+    },
+    "fontSizes": {
+      "h1": "59.904px",
+      "h2": "59.904px",
+      "body": "24px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "16px"
+  },
+  "components": {
+    "input": {
+      "background": "transparent",
+      "textColor": "#000A19",
+      "borderColor": null,
+      "borderRadius": "0px",
+      "borderRadiusCorners": {
+        "topLeft": "0px",
+        "topRight": "0px",
+        "bottomRight": "0px",
+        "bottomLeft": "0px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "https://narsunstudios.com/assets/logos/logo.svg",
+    "favicon": "https://narsunstudios.com/favicon.ico",
+    "ogImage": "https://narsunstudios.com/assets/opengraph/narsunstudios.webp"
+  },
+  "__framework_hints": [],
+  "__llm_logo_reasoning": {
+    "selectedIndex": 0,
+    "reasoning": "Strong indicators: variant bonus (+8), in header, header location, visible, src contains logo, alt exactly matches brand name \"Narsun Studios\", extremely large (likely og:image, heavy penalty). Score: 73 (clear winner by 43 points)",
+    "confidence": 0.9
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "LLM failed"
+    },
+    "secondary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "LLM failed"
+    },
+    "confidence": 0
+  },
+  "confidence": {
+    "buttons": 0,
+    "colors": 0,
+    "overall": 0
+  }
+}
